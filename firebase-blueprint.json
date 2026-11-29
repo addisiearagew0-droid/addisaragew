@@ -1,0 +1,55 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated Selam Voice user account created via Gmail (Google Sign-In) or Mobile Number (Phone OTP).",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the user."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name shown in Selam Voice."
+        },
+        "authMethod": {
+          "type": "string",
+          "enum": ["GOOGLE", "PHONE"],
+          "description": "Primary authentication method used to register."
+        },
+        "email": {
+          "type": "string",
+          "description": "Optional Gmail address for Google Sign-In users."
+        },
+        "phoneNumber": {
+          "type": "string",
+          "description": "Optional E.164 mobile phone number."
+        },
+        "creatorSupported": {
+          "type": "boolean",
+          "description": "True once the user has given encouragement/support to the creator so 15-second support ad prompts stop."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() at account creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp() on profile changes."
+        }
+      },
+      "required": ["userId", "displayName", "authMethod", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Owner-only user profile storing Gmail/Phone sign-up identity for Selam Voice."
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Selam Voice",
+  "description": "Amharic accessibility voice assistant with shake-to-wake, quick-listen notification, and AI-powered hands-free phone actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

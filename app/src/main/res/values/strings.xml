@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Selam Voice</string>
+    <string name="app_subtitle_am">ሰላም ድምፅ — የአማርኛ አጋዥ ረዳት</string>
+    <string name="nav_assistant">ረዳት / Voice</string>
+    <string name="nav_actions">ተግባራት / Tools</string>
+    <string name="nav_settings">ቅንብሮች / Setup</string>
+
+    <string name="notification_channel_name">Selam Always-On Background Service</string>
+    <string name="notification_channel_desc">Keeps Selam Voice running in the background with shake-to-wake and quick listen</string>
+    <string name="notification_title">ሰላም ድምፅ በጀርባ ክፍት ነው • Selam Running in Background</string>
+    <string name="notification_body_shake_on">አይዘጋም • ስልኩን ያነቃንቁ ወይም አዳምጥ ይንኩ (Shake or Listen)</string>
+    <string name="notification_body_shake_off">አይዘጋም • በጀርባ ዝግጁ ነው (Always Ready in Background)</string>
+    <string name="notification_action_listen">አዳምጥ / Listen</string>
+    <string name="notification_action_torch">ባትሪ / Torch</string>
+    <string name="notification_action_close_apps">አፖች ዝጋ / Close Apps</string>
+    <string name="notification_action_stop">አቁም / Stop</string>
+
+    <string name="cd_mic_listen">Start listening for Amharic or English voice command</string>
+    <string name="cd_mic_stop">Stop listening</string>
+    <string name="cd_speak_toggle">Toggle spoken voice feedback</string>
+    <string name="cd_flashlight_toggle">Toggle device flashlight</string>
+    <string name="cd_send_command">Send typed voice command</string>
+    <string name="cd_clear_history">Clear conversation history</string>
+    <string name="cd_launch_app">Open installed application</string>
+    <string name="cd_close_app">Close application and open Force Stop settings</string>
+    <string name="cd_open_all_actions">Open all actions and controls menu</string>
+    <string name="cd_sign_in_gmail">Continue with Gmail Google account</string>
+    <string name="cd_send_otp">Send SMS verification code to mobile number</string>
+    <string name="cd_verify_otp">Verify SMS code and sign up</string>
+    <string name="cd_sign_out">Sign out from Selam Voice</string>
+    <string name="cd_speak_encouragement">Listen to daily Amharic encouragement</string>
+    <string name="cd_refresh_encouragement">Get a new Amharic encouragement message</string>
+    <string name="accessibility_service_label">Selam Full Voice Control (ሰላም ሙሉ የድምፅ ቁጥጥር)</string>
+    <string name="accessibility_service_description">Allows Selam Voice (built by Addisie Aragaw / አዲሴ አራጋው) to navigate Back, Home, Recents, Notifications, scroll pages, read screen content, and tap buttons hands-free by voice.</string>
+    <string name="cd_copy_account">Copy account number</string>
+    <string name="cd_enable_accessibility">Enable full phone voice accessibility service</string>
+    <string name="cd_close_ad_for_now">Close creator support prompt for now</string>
+</resources>
